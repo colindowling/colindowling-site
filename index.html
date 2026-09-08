@@ -88,12 +88,17 @@
 
     .positioning {
       font-family: 'IBM Plex Mono', monospace;
-      font-size: 11px;
+      font-size: 14px;
       font-weight: 400;
       color: var(--accent);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      line-height: 1.5;
+      max-width: 30ch;
       margin-bottom: 18px;
+    }
+
+    @media (max-width: 640px) {
+      .positioning { font-size: 13px; }
     }
 
     .tagline {
@@ -273,7 +278,7 @@
       <div class="name">
         Colin Dowling<span class="cursor" aria-hidden="true"></span>
       </div>
-      <div class="positioning">Infrastructure &amp; AI Advisory</div>
+      <div class="positioning">I&rsquo;m the person that knows the person you probably need to know.</div>
       <p class="tagline">
         Twenty years building and selling enterprise infrastructure
         at scale, from hosting to cloud to AI.
